@@ -10,6 +10,7 @@ end
 if SERVER then
     local u8 = include("utf8_lib/init.lua")
     u8.config = {
+        base_dir = "utf8_lib/",
         conversion = {
             uc_lc = utf8_uc_lc,
             lc_uc = utf8_lc_uc
@@ -24,6 +25,7 @@ if SERVER then
 else
     local u8 = include("utf8_lib/init.lua")
     u8.config = {
+        base_dir = "utf8_lib/",
         conversion = {
             uc_lc = utf8_uc_lc,
             lc_uc = utf8_lc_uc
