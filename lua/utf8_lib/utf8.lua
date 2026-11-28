@@ -1063,20 +1063,5 @@ end
 function M.gsub(str, regex, repl, limit)
 	return utf8gsub(str, regex, repl, limit)
 end
-function M.dump(s)
-	return dump(s)
-end
-function M.format(s)
-	return format(s)
-end
-function M.lower(s)
-	return lower(s)
-end
-function M.upper(s)
-	return upper(s)
-end
-function M.rep()
-	return rep(s)
-end
 
 return M
